@@ -1,0 +1,37 @@
+[
+	{
+		"id" : 3,
+		"first_name" : "Jim",
+		"last_name" : "Halpert",
+		"department" : "Sales",
+		"hire_date" : "2005-04-21"
+	},
+	{
+		"id" : 5,
+		"first_name" : "Ryan",
+		"last_name" : "Howard",
+		"department" : "Sales",
+		"hire_date" : "2005-06-01"
+	},
+	{
+		"id" : 10,
+		"first_name" : "Stanley",
+		"last_name" : "Hudson",
+		"department" : "Sales",
+		"hire_date" : "2005-11-20"
+	},
+	{
+		"id" : 22,
+		"first_name" : "Phyllis",
+		"last_name" : "Smith",
+		"department" : "Sales",
+		"hire_date" : "2005-10-10"
+	},
+	{
+		"id" : 9,
+		"first_name" : "Phyllis",
+		"last_name" : "Vance",
+		"department" : "Sales",
+		"hire_date" : "2005-10-01"
+	}
+]
